@@ -12,8 +12,6 @@ this project is a living lab for next.js and react features. it includes:
 - app router, rsc + streaming, actions
 - sanity integration for blog, ISR, PPR through Cache Components
 - React view transitions
-- a mini golf ⛳️ game using three.js + fiber + drei + rapier
-- react compiler for mini golf components
 - comments page w [convex](https://convex.dev)
 
 

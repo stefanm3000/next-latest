@@ -10,7 +10,7 @@ Official skills are installed in `.agents/skills/` from `vercel/next.js` release
 
 - `next-dev-loop`: inspect the Next.js MCP endpoint and browser when verifying runtime changes.
 - `next-cache-components-adoption`: preserve PPR while migrating Cache Components behavior.
-- `next-bundle-optimizer`: use for a requested bundle audit or optimization, particularly the mini-golf route.
+- `next-bundle-optimizer`: use for a requested bundle audit or optimization.
 
 `vercel-react-view-transitions` comes from `vercel-labs/agent-skills` commit `063bee94c3f4df8453406c830b0a7df0f2860278` and covers the app's React 19.3 transition patterns.
 

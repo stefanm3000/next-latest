@@ -1,4 +1,4 @@
-import { Film, BookOpen, Flag, MessageCircle, Radio } from "lucide-react";
+import { Film, BookOpen, MessageCircle, Radio } from "lucide-react";
 import { ProjectLink } from "./_components/project-link";
 import { Metadata } from "next";
 import { Routes } from "../utils/routes";
@@ -33,14 +33,6 @@ export default function Home() {
         icon={<BookOpen className="w-6 h-6 text-green-400" />}
         transitionName="blog"
         href={Routes.BLOG}
-      />
-
-      <ProjectLink
-        title="mini golf"
-        description="play mini golf"
-        icon={<Flag className="w-6 h-6 text-blue-400" />}
-        transitionName="mini-golf"
-        href={Routes.GOLF}
       />
 
       <ProjectLink
