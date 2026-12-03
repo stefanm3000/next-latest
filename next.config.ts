@@ -2,7 +2,7 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   experimental: {
-    agentUpgrade: "security",
+    agentUpgrade: "latest",
   },
   cacheComponents: true,
   partialPrefetching: false,
